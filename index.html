@@ -262,7 +262,7 @@
     <div class="badge"><span class="dot"></span> Free Fire Bot · Live</div>
 
     <h1>5-Player Group<br>Invite Sender</h1>
-    <p class="sub">Enter your Free Fire UID below. The bot will send a 5-player group invite request to that UID instantly.</p>
+    <p class="sub">Enter your Free Fire UID below. The bot will log in automatically and send a 5-player group invite to that UID.</p>
 
     <form id="form" autocomplete="off">
       <label for="uid">Free Fire UID</label>
@@ -338,7 +338,6 @@ form.addEventListener("submit", async (e) => {
         "Content-Type": "application/json",
         "Accept": "*/*"
       },
-      credentials: "include",
       body: JSON.stringify({ uid })
     });
 
