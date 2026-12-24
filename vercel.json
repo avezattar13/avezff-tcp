@@ -1,8 +1,3 @@
 {
-  "rewrites": [
-    {
-      "source": "/api/send-5group-invite",
-      "destination": "https://app.ffbot.site/api/send-5group-invite"
-    }
-  ]
+  "rewrites": []
 }
